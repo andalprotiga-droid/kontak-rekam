@@ -1,0 +1,6 @@
+{
+  "name": "Kontak & Rekam",
+  "description": "Aplikasi daftar kontak lokal dan perekam layar berukuran kecil dengan MediaProjection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

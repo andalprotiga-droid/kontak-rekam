@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Kontak &amp; Rekam</string>
+    <string name="contacts_title">Daftar Kontak</string>
+    <string name="contacts_count_format">%d kontak</string>
+    <string name="contacts_empty">Tidak ada kontak</string>
+    <string name="contacts_loading">Memuat kontak…</string>
+    <string name="contacts_permission_title">Izin Akses Kontak Diperlukan</string>
+    <string name="contacts_permission_rationale">Aplikasi memerlukan izin membaca kontak agar dapat menampilkan daftar nama dan nomor telepon langsung dari perangkat Anda. Semua data tetap tersimpan aman di perangkat.</string>
+    <string name="grant_permission">Beri Izin</string>
+    <string name="open_settings">Buka Pengaturan</string>
+    <string name="contacts_load_error">Gagal memuat daftar kontak.</string>
+
+    <string name="record_screen">Rekam Layar</string>
+    <string name="stop_recording">Stop</string>
+    <string name="recording_status_label">Merekam</string>
+    <string name="settings_title">Pengaturan Perekam</string>
+    <string name="settings_content_description">Pengaturan perekam layar</string>
+    <string name="settings_resolution">Resolusi Video</string>
+    <string name="settings_fps">Frame Rate (FPS)</string>
+    <string name="settings_audio_mic">Rekam Suara Mikrofon</string>
+    <string name="settings_audio_subtitle">AAC mono 64 kbps • 44.1 kHz</string>
+    <string name="settings_size_hint">Perkiraan ukuran 360p: ~4–5 MB per menit</string>
+    <string name="settings_auto_scroll_speed">Kecepatan Auto-scroll</string>
+    <string name="settings_auto_scroll_speed_hint">%1$d dp/detik</string>
+    <string name="settings_loop_from_top">Ulangi dari atas</string>
+    <string name="settings_loop_from_top_subtitle">Jika mati, auto-scroll berhenti di kontak terakhir</string>
+    <string name="auto_scroll_active_badge">Auto-scroll aktif</string>
+    <string name="settings_done">Tutup</string>
+
+    <string name="mic_permission_denied">Izin mikrofon ditolak. Rekaman tetap dapat berjalan tanpa suara.</string>
+    <string name="recording_saved_format">Rekaman tersimpan: %1$s (%.2f MB)</string>
+    <string name="recording_error_empty">Rekaman gagal atau file kosong (0 byte).</string>
+    <string name="recording_error_generic">Gagal memulai perekaman layar: %1$s</string>
+    <string name="recording_cancelled">Izin tangkapan layar dibatalkan.</string>
+
+    <string name="notification_channel_name">Perekam Layar</string>
+    <string name="notification_channel_desc">Menampilkan status saat layar sedang direkam</string>
+    <string name="notification_recording_title">Perekam Layar Aktif</string>
+    <string name="notification_recording_text">Sedang merekam layar (%1$s • %2$d FPS)</string>
+    <string name="notification_stop_action">Stop</string>
+
+    <string name="automation_menu_title">Otomasi (Opsional)</string>
+    <string name="automation_screen_title">Otomasi (Opsional)</string>
+    <string name="accessibility_service_label">Kontak &amp; Rekam - Otomasi Gestur</string>
+    <string name="accessibility_service_description">Opsional: hanya digunakan untuk mengirim ketukan dan geseran otomatis saat Anda menekan Mulai atau Putar Macro. Tidak membaca layar atau kata sandi.</string>
+    <string name="automation_notif_channel_name">Panel Otomasi</string>
+    <string name="automation_notif_channel_desc">Menampilkan status panel melayang dan kontrol darurat otomasi</string>
+    <string name="automation_notif_title">Otomasi Siap</string>
+    <string name="automation_notif_running">Otomasi sedang berjalan</string>
+    <string name="automation_notif_show_panel">Tampilkan Panel</string>
+    <string name="automation_notif_stop">Stop Darurat</string>
+</resources>
